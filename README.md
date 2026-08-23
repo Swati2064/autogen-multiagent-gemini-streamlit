@@ -306,20 +306,6 @@ This project demonstrates practical implementation of:
 
 ---
 
-# 🔮 Future Improvements
-
-* 🧠 Add agent memory
-* 🛠️ Add custom tools for agents
-* 📅 Integrate real-time calendars
-* 🗄️ Add database support
-* 👥 Add more specialized agents
-* 📊 Add agent activity monitoring
-* 🖼️ Add advanced vision capabilities
-* 🚀 Deploy applications to the cloud
-* 🔐 Add user authentication
-
----
-
 # 👩‍💻 Author
 
 ## Swati Jadhav
@@ -333,12 +319,6 @@ https://github.com/swati2064
 ### LinkedIn
 
 https://www.linkedin.com/in/swati-jadhav-b759a6315/
-
----
-
-# ⭐ Support
-
-If you find this project useful, please consider giving the repository a ⭐ on GitHub.
 
 ---
 
