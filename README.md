@@ -311,15 +311,6 @@ This project demonstrates practical implementation of:
 ## Swati Jadhav
 
 **B.Tech in Artificial Intelligence & Data Science**
-
-### GitHub
-
-https://github.com/swati2064
-
-### LinkedIn
-
-https://www.linkedin.com/in/swati-jadhav-b759a6315/
-
 ---
 
 <p align="center">
